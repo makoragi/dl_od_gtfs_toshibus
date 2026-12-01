@@ -1,2 +1,2 @@
 "feed_publisher_name","feed_publisher_url","feed_lang","feed_start_date","feed_end_date","feed_version"
-"熊本都市バス","https://www.kumamoto-toshibus.co.jp/","ja","20260606","20270103","20260606_20261130"
+"熊本都市バス","https://www.kumamoto-toshibus.co.jp/","ja","20261201","20270103","20261201_20261201"
